@@ -28,14 +28,16 @@ export default function AboutPage() {
               </h1>
               <p className="mt-2 font-essay-mono text-xs text-essay-muted">{ESSAY_BYLINE}</p>
               <p className="mt-6 text-justify font-essay-sans text-base leading-relaxed text-essay-muted">
-                Backend engineer focused on auth flows that don&apos;t leak, rate limits that hold
-                under load, and pipelines that reconcile.
+                Backend and applied AI engineer. I build Python services around language models:
+                streaming gateways with retries and fallback, structured extraction that is
+                validated, and retrieval pipelines that keep sensitive text out of third-party APIs.
               </p>
               <p className="mt-4 text-justify font-essay-sans text-base leading-relaxed text-essay-muted">
-                I am also building AI systems in public, starting with the Bench Notes series.
+                I am working through a 26-week AI engineering programme in public, with a
+                deliverable shipped every week, starting with the Bench Notes series.
               </p>
               <p className="mt-4 font-essay-sans text-sm text-essay-ink">
-                Currently open to full-time and contract backend, IAM, and AI systems work.
+                Open to remote and UK-based AI, backend and inference engineering roles.
               </p>
             </header>
 
@@ -47,13 +49,25 @@ export default function AboutPage() {
                 What I do
               </h2>
               <p className="text-justify font-essay-sans text-base leading-relaxed text-essay-ink">
-                I lead backend development at{' '}
-                <strong className="font-medium">Traq Authenticator</strong>, an identity and access
-                management product built on Django and PostgreSQL. The work sits behind verification
-                flows and was built under a security-review constraint. I have not published a
-                dedicated essay for that card yet. The public write-ups beside it are the TraqHq and
-                traq_frontend essays, which are about the supply-chain product, not a transferred
-                result from the IAM work.
+                I am a Senior Software Engineer at{' '}
+                <strong className="font-medium">Traq Authenticator</strong>, where I lead backend
+                development on a Django and PostgreSQL platform for identity verification and
+                supply-chain traceability. The work covers secure REST APIs, password-breach
+                checks, Redis rate limiting, file validation, and CI/CD for testing and deployment.
+              </p>
+              <p className="text-justify font-essay-sans text-base leading-relaxed text-essay-ink">
+                Alongside that I build LLM services. So far that is a FastAPI gateway with
+                streaming, retries, fallback routing and caching over local Ollama models and AWS
+                Bedrock; structured invoice extraction with Pydantic validation; and an
+                S3-to-Lambda ingestion pipeline with PII redaction, chunking and de-duplication,
+                which is still in progress. The code is in the{' '}
+                <a
+                  href="https://github.com/gogiraFoundation/ai-eng-26wks_curriculum"
+                  className="text-essay-accent underline underline-offset-4"
+                >
+                  curriculum repository
+                </a>
+                .
               </p>
               <p className="text-justify font-essay-sans text-base leading-relaxed text-essay-ink">
                 I came to backend engineering through energy analytics and blockchain data, where I
@@ -81,7 +95,11 @@ export default function AboutPage() {
               <dl className="space-y-3 font-essay-sans text-sm leading-relaxed text-essay-ink">
                 <div>
                   <dt className="font-medium text-essay-muted">Languages &amp; frameworks</dt>
-                  <dd className="mt-1">Python · Django · REST APIs</dd>
+                  <dd className="mt-1">Python · Django · FastAPI · REST APIs</dd>
+                </div>
+                <div>
+                  <dt className="font-medium text-essay-muted">AI &amp; retrieval</dt>
+                  <dd className="mt-1">AWS Bedrock · Ollama · Pydantic · pgvector · Presidio</dd>
                 </div>
                 <div>
                   <dt className="font-medium text-essay-muted">Data</dt>
@@ -89,7 +107,7 @@ export default function AboutPage() {
                 </div>
                 <div>
                   <dt className="font-medium text-essay-muted">Infrastructure</dt>
-                  <dd className="mt-1">Docker · CI/CD · AWS · GCP</dd>
+                  <dd className="mt-1">Docker · CI/CD · AWS (Lambda, S3, Bedrock) · GCP</dd>
                 </div>
               </dl>
             </section>
