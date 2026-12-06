@@ -7,7 +7,7 @@ import { useAnalyticsEvent } from '@/hooks/useAnalyticsEvent'
 import api from '@/lib/api'
 
 const HOW_I_WORK =
-  'I am a backend engineer building AI systems, and I lead backend development at Traq Authenticator. I care about auth flows that do not leak, rate limits that hold under load, and pipelines that reconcile. I would rather show a dated test, a tagged build, or a write-up of a failure than a list of tools. I came to this work through energy analytics and an MSc that trained me to ask where a number came from before trusting it.'
+  'I am a backend and applied AI engineer. I am a Senior Software Engineer at Traq Authenticator, and I build LLM services in Python: gateways with streaming, retries and fallback, validated structured extraction, and retrieval pipelines that keep sensitive text out of third-party APIs. I care about auth flows that do not leak, rate limits that hold under load, and pipelines that reconcile. I would rather show a dated test, a tagged build, or a write-up of a failure than a list of tools. I came to this work through energy analytics and an MSc that trained me to ask where a number came from before trusting it.'
 
 const SKILL_CATEGORY_LABELS: Record<string, string> = {
   programming: 'Programming Languages',
