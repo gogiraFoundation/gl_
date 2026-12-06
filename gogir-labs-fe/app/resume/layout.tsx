@@ -2,16 +2,16 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import Script from 'next/script'
 
-const title = 'Resume | Emmanuel Ugbaje | Backend engineer building AI systems'
+const title = 'Resume | Emmanuel Ugbaje | Backend and applied AI engineer'
 
 const description =
-  'Backend engineer building AI systems. Lead backend at Traq Authenticator. MSc Renewable Energy and Sustainable Technology. Experience, education and skills.'
+  'Backend and applied AI engineer. Senior Software Engineer at Traq Authenticator, building LLM services and retrieval pipelines in Python. MSc Renewable Energy and Sustainable Technology. Experience, education and skills.'
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Emmanuel Ugbaje',
-  jobTitle: 'Backend engineer building AI systems',
+  jobTitle: 'Senior Software Engineer',
   description,
   url: 'https://www.gogirlabs.uk/resume',
   sameAs: [
@@ -22,7 +22,9 @@ const jsonLd = {
   knowsAbout: [
     'Django',
     'Python',
-    'IAM',
+    'FastAPI',
+    'LLM',
+    'AWS Bedrock',
     'Authentication',
     'Redis',
     'Docker',
@@ -53,9 +55,10 @@ export const metadata: Metadata = {
     'Emmanuel Ugbaje',
     'resume',
     'CV',
-    'Backend engineer building AI systems',
+    'Backend and applied AI engineer',
     'Traq Authenticator',
-    'IAM',
+    'FastAPI',
+    'LLM',
     'Django',
     'Python',
     'Redis',
