@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 
 const title = 'About'
 const description =
-  'Backend engineer building AI systems. Lead backend at Traq Authenticator. Background in energy analytics, where I learned to ask where a number came from before trusting it.'
+  'Backend and applied AI engineer. Senior Software Engineer at Traq Authenticator, building LLM services and retrieval pipelines in Python. Background in energy analytics, where I learned to ask where a number came from before trusting it.'
 
 export const metadata: Metadata = {
   title,
@@ -11,9 +11,11 @@ export const metadata: Metadata = {
   keywords: [
     'Emmanuel Ugbaje',
     'backend engineer',
-    'Lead Developer',
+    'Senior Software Engineer',
+    'AI engineer',
+    'LLM',
     'Traq Authenticator',
-    'IAM',
+    'FastAPI',
     'Django',
     'Python',
     'PostgreSQL',
