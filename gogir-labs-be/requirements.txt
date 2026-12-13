@@ -1,4 +1,4 @@
-Django==5.2.19
+Django==5.2.20
 djangorestframework==3.18.3
 # 5.5.1 reads its version via importlib.metadata, so setuptools 82+ (no pkg_resources) is safe.
 djangorestframework-simplejwt==5.5.1
