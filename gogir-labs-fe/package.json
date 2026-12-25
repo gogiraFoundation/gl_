@@ -24,7 +24,7 @@
     "@hookform/resolvers": "^5.9.2",
     "@tanstack/react-query": "^5.14.2",
     "@types/dompurify": "^3.0.5",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "clsx": "^2.1.0",
     "date-fns": "^3.0.6",
     "dompurify": "^3.5.0",
